@@ -29,15 +29,13 @@ export default function CallToAction() {
           </p>
 
           {/* CTA Buttons */}
+          <a href="mailto:shashwat@theindierise.com">
           <div className="flex flex-wrap gap-4 justify-center md:justify-start mb-8">
             <button className="flex items-center gap-2 border border-white px-5 py-2.5 rounded-full hover:bg-white hover:text-black transition">
-              Get a Demo
+              Talk to Us
             </button>
-            <button className="flex items-center gap-2 border border-white px-5 py-2.5 rounded-full hover:bg-white hover:text-black transition">
-              Talk To Our Team
-            </button>
-          </div>
-
+            </div>
+            </a> 
           {/* Connect with us text and social icons */}
           <div className="mt-8 text-center md:text-left">
             <p className="text-white text-sm mb-3">Connect with us</p>

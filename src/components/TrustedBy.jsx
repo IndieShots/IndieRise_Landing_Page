@@ -8,7 +8,7 @@ const clients = [
     description: 'A leading media production company known for commercial hits.',
   },
   {
-    name: 'Arachnid',
+    name: 'Arachnoid',
     logo: '/assets/arachnoid.png',
     description: 'An innovative tech firm pushing creative boundaries.',
   },

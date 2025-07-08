@@ -6,8 +6,6 @@ export default function VolatileTrailer() {
 
   return (
     <>
-     
-
       {showModal && (
         <div className="fixed inset-0 bg-black bg-opacity-90 flex justify-center items-center z-50">
           <div className="relative w-[90%] max-w-[900px] aspect-video">
@@ -18,7 +16,7 @@ export default function VolatileTrailer() {
               ✕
             </button>
             <video
-              src="/AnnouncementTeaserFinalCut.mp4"
+              src="/assets/AnnouncementTeaserFinalCut.mp4"
               controls
               autoPlay
               className="w-full h-full rounded-xl border border-white shadow-xl"
