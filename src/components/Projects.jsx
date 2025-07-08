@@ -18,7 +18,7 @@ const projects = [
     description: '12 stories. 12 realities. One volatile truth! An AI-animated anthology series. Click to watch the teaser.',
     imageSrc: 'https://images.unsplash.com/photo-1677756119517-756a188d2d9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80',
    
-    videoSrc: '/assets/AnnouncementTeaserFinalCut-v2.mp4',
+    videoSrc: 'https://player.cloudinary.com/embed/?cloud_name=dp8y0e77p&public_id=AnnouncementTeaserFinalCut-v2_powhfv&profile=cld-default',
   },
   {
     title: 'Upcoming Film 1',
