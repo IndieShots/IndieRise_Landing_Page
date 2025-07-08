@@ -16,7 +16,7 @@ export default function VolatileTrailer() {
               ✕
             </button>
             <video
-              src="/assets/AnnouncementTeaserFinalCut.mp4"
+              src="https://res.cloudinary.com/dp8y0e77p/video/upload/v1751993910/AnnouncementTeaserFinalCut-v2_powhfv.mp4"
               controls
               autoPlay
               className="w-full h-full rounded-xl border border-white shadow-xl"
