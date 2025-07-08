@@ -85,7 +85,7 @@ export default function TrustedBy() {
                 onMouseLeave={handleMouseLeave}
               >
                 <img src={client.logo} alt={client.name} />
-                <span>{client.name}</span>
+                <span className="trusted-by-label">{client.name}</span>
                 {activeIndex === index && (
                   <div className="logo-description">
                     <p>{client.description}</p>

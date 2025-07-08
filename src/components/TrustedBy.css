@@ -82,6 +82,7 @@
 }
 
 /* Name under logo */
+/*
 .trusted-by-logo span {
   display: block;
   margin-top: 0.75rem;
@@ -89,11 +90,14 @@
   color: #ccc;
   transition: color 0.3s ease;
 }
+*/
 
 /* Change name color to indigo on logo hover */
+/*
 .trusted-by-logo:hover span {
-  color: #4f46e5; /* indigo-600 */
+  color: #4f46e5;
 }
+*/
 
 /* Description on hover */
 .logo-description {
@@ -132,4 +136,18 @@
   100% {
     transform: translateX(-50%);
   }
+}
+
+.trusted-by-label {
+  display: none;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.trusted-by-logo:hover .trusted-by-label,
+.trusted-by-logo.active .trusted-by-label {
+  display: block;
+  color: #4f46e5; /* indigo-600 */
 }
