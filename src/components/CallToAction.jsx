@@ -42,7 +42,7 @@ export default function CallToAction() {
             <div className="flex justify-center md:justify-start gap-6">
               {/* LinkedIn Icon */}
               <a
-                href="https://www.linkedin.com/company/indierise"
+                href="https://www.linkedin.com/company/indierise-research-labs"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
