@@ -51,9 +51,26 @@ export default function CallToAction() {
                 <img
                   src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
                   alt="LinkedIn"
-                  className="w-6 h-6 cursor-pointer"
+                  className="w-6 h-6 cursor-pointer grayscale hover:grayscale-0 transition-all duration-300"
                   draggable="false"
                 />
+              </a>
+
+              {/* Twitter/X Icon */}
+              <a
+                href="https://x.com/theindierise?t=7Marc4zKnxRhKqyq6uJU3A&s=08"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                className="cursor-pointer transition-transform hover:scale-110 inline-flex"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  className="w-6 h-6 cursor-pointer fill-current grayscale hover:grayscale-0 transition-all duration-300"
+                  draggable="false"
+                >
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
               </a>
 
               {/* Instagram Icon */}
@@ -67,7 +84,7 @@ export default function CallToAction() {
                 <img
                   src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
                   alt="Instagram"
-                  className="w-6 h-6 rounded cursor-pointer"
+                  className="w-6 h-6 rounded cursor-pointer grayscale hover:grayscale-0 transition-all duration-300"
                   draggable="false"
                 />
               </a>

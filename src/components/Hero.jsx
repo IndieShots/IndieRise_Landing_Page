@@ -1,7 +1,18 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { X } from 'lucide-react';
 
 export default function Hero() {
   const canvasRef = useRef(null);
+  const [showShowReel, setShowShowReel] = useState(false);
+
+  const handleShowReelClick = () => {
+    setShowShowReel(true);
+  };
+
+  const handleCloseShowReel = () => {
+    setShowShowReel(false);
+  };
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -174,11 +185,58 @@ export default function Hero() {
           <button className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition">
             EXPLORE INDIESHOTS
           </button>
-          <button className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition">
+          <button 
+            onClick={handleShowReelClick}
+            className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition"
+          >
             WATCH SHOW REEL
           </button>
         </div>
       </div>
+
+      {/* Show Reel Modal */}
+      <AnimatePresence>
+        {showShowReel && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={handleCloseShowReel}
+            className="fixed inset-0 bg-black/90 backdrop-blur-sm flex justify-center items-center z-50 p-4"
+          >
+            <motion.div
+              initial={{ scale: 0.9, y: 20 }}
+              animate={{ scale: 1, y: 0 }}
+              exit={{ scale: 0.9, y: 20 }}
+              transition={{ type: 'spring', damping: 25, stiffness: 200 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-4xl bg-black border border-white/10 rounded-2xl shadow-2xl overflow-hidden"
+            >
+              <div className="bg-black/50 aspect-video">
+                <video 
+                  src="https://res.cloudinary.com/dp8y0e77p/video/upload/v1752158624/AD1_Showreel_2_hpjsjh.mp4"
+                  controls 
+                  autoPlay 
+                  className="w-full h-full object-contain" 
+                />
+              </div>
+              <div className="p-6">
+                <h2 className="text-2xl font-bold text-indigo-400 mb-2">AD1 Show Reel</h2>
+                <p className="text-white/80 text-sm">Experience our latest cinematic innovations and storytelling breakthroughs.</p>
+              </div>
+              <motion.button
+                whileHover={{ scale: 1.1, rotate: 90 }}
+                whileTap={{ scale: 0.9 }}
+                onClick={handleCloseShowReel}
+                className="absolute top-4 right-4 text-white bg-indigo-600 hover:bg-indigo-500 w-9 h-9 rounded-full flex items-center justify-center"
+                aria-label="Close modal"
+              >
+                <X size={20} />
+              </motion.button>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }

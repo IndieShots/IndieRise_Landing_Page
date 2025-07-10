@@ -28,6 +28,11 @@ const clients = [
     description: 'State government supporting art, film, and innovation.',
   },
   {
+    name: 'Hultz Prize India',
+    logo: '/assets/hultz_prize_india.png',
+    description: 'Recognizing and supporting innovative social enterprises in India.',
+  },
+  {
     name: 'Jadavpur University',
     logo: '/assets/jadavpur.png',
     description: 'Prestigious institution contributing to research and media.',
@@ -51,11 +56,6 @@ const clients = [
     name: 'Non Stop Entertainment',
     logo: '/assets/nonstop_ent.png',
     description: 'Producers of large-scale entertainment experiences.',
-  },
-  {
-    name: 'Non Stop Music',
-    logo: '/assets/nonstop_music.png',
-    description: 'Music label known for innovative soundscapes.',
   },
 ];
 
