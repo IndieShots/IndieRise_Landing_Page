@@ -54,7 +54,6 @@ export default function WhatWeDo() {
                   window.open('https://elearn.nptel.ac.in/shop/iit-workshops/ongoing/ai-powered-content-creation-filmmaking-from-imagination-to-execution-batch-2/?v=c86ee0d9d7ed', '_blank', 'noopener,noreferrer');
                 }
               }}
-              style={{ cursor: (service.title === 'IndieShots' || service.title === 'AI Avatars & Motion Capture' || service.title === 'Foundational Models & VFX' || service.title === 'Foundational Models & VFX Pipelines' || service.title === 'Creative Education & Labs') ? 'pointer' : 'default' }}
             >
               <div className="card-content">
                 <div className="fancy-card-icon">
