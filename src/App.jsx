@@ -8,12 +8,14 @@ import VolatileTrailer from './components/VolatileTrailer';
 import LiquidBackground from './components/LiquidBackground';
 import TrustedBy from './components/TrustedBy'; // ✅ new import
 import Footer from './components/Footer'; // adjust path as needed
+// import BackgroundVideo from './components/BackgroundVideo';
 
 function App() {
   return (
     <>
+      {/* <BackgroundVideo /> */}
       <LiquidBackground />
-      <div className="relative z-10 min-h-screen bg-transparent text-white font-sans">
+      <div className="relative z-10 min-h-screen bg-black text-white font-sans overflow-visible">
         <Hero />
         <WhatWeDo />
         <Projects />

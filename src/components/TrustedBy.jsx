@@ -57,6 +57,11 @@ const clients = [
     logo: '/assets/nonstop_ent.png',
     description: 'Producers of large-scale entertainment experiences.',
   },
+  {
+    name: 'Dharma Productions',
+    logo: '/assets/dharma-lg.png',
+    description: 'One of India’s leading film production and distribution companies.',
+  },
 ];
 
 export default function TrustedBy() {

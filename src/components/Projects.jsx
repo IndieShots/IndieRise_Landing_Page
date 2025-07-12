@@ -38,10 +38,30 @@ const projects = [
     videoSrc: 'https://res.cloudinary.com/dp8y0e77p/video/upload/v1751993910/AnnouncementTeaserFinalCut-v2_powhfv.mp4',
     links: [
       {
+        type: 'imdb',
+        url: '',
+        icon: ExternalLink,
+        label: 'IMDb'
+      },
+      {
         type: 'instagram',
-        url: 'https://www.instagram.com/reel/DLIinQPT3j0/?igsh=MXFqY3g1bmN1Zm4zNg==',
+        url: 'https://www.instagram.com/theindierise',
         icon: Instagram,
         label: 'Instagram'
+      }
+    ]
+  },
+  {
+    title: 'DHADAK 2',
+    description: 'Official trailer for DHADAK 2 starring Siddhant Chaturvedi, Triptii Dimri, and Shazia Iqbal. Experience the next chapter in this acclaimed series.',
+    videoSrc: 'https://res.cloudinary.com/dp8y0e77p/video/upload/v1752299480/DHADAK_2_-_OFFICIAL_TRAILER___Siddhant_Chaturvedi___Triptii_Dimri___Shazia_Iqbal___1st_August_zzvrh1.mp4',
+    imageSrc: '',
+    links: [
+      {
+        type: 'imdb',
+        url: 'https://www.imdb.com/title/tt13451410/?ref_=nv_sr_srsg_3_tt_7_nm_0_in_0_q_Dhadak%2520',
+        icon: ExternalLink,
+        label: 'IMDb'
       }
     ]
   },
@@ -148,7 +168,13 @@ export default function ProjectsShowcase() {
         <AnimatePresence>
           <motion.div
             key={selectedProject.title}
-            className="absolute inset-0"
+            className="absolute left-0 w-full h-full"
+            style={{
+              top: 0,
+              height: '100%',
+              zIndex: 0,
+              pointerEvents: 'none',
+            }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1, transition: { duration: 0.3, ease: 'easeInOut' } }}
             exit={{ opacity: 0, transition: { duration: 0.2 } }}
@@ -161,8 +187,8 @@ export default function ProjectsShowcase() {
                 muted
                 playsInline
                 preload="metadata"
-                className="w-full h-full object-cover absolute inset-0"
-                style={{ zIndex: 0 }}
+                className="w-full h-full object-cover"
+                style={{}}
                 onLoadStart={() => console.log(`Loading video: ${selectedProject.title}`)}
                 onCanPlay={() => console.log(`Video ready: ${selectedProject.title}`)}
               />
@@ -172,9 +198,9 @@ export default function ProjectsShowcase() {
                 alt={`${selectedProject.title} background`}
                 className="w-full h-full object-cover"
                 loading="eager"
+                style={{}}
               />
             )}
-            <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent" />
           </motion.div>
         </AnimatePresence>
         

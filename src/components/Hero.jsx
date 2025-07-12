@@ -182,9 +182,14 @@ export default function Hero() {
         <h1 className="text-6xl font-semibold mb-4 tracking-wider">IndieRise</h1>
         <p className="text-xl text-gray-400 mb-10">Reimagining Storytelling with AI</p>
         <div className="flex flex-wrap justify-center gap-6">
-          <button className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition">
+          <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdyTE7GXksNo6UbZWfq30biHkxUUQkYbTKNrHK8pTU3KXN1kg/viewform?usp=dialog"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition"
+          >
             EXPLORE INDIESHOTS
-          </button>
+          </a>
           <button 
             onClick={handleShowReelClick}
             className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition"
@@ -214,14 +219,14 @@ export default function Hero() {
             >
               <div className="bg-black/50 aspect-video">
                 <video 
-                  src="https://res.cloudinary.com/dp8y0e77p/video/upload/v1752158624/AD1_Showreel_2_hpjsjh.mp4"
+                  src="https://res.cloudinary.com/dp8y0e77p/video/upload/v1752168658/Action_Promo_showcase_1_yttr1u.mp4"
                   controls 
                   autoPlay 
                   className="w-full h-full object-contain" 
                 />
               </div>
               <div className="p-6">
-                <h2 className="text-2xl font-bold text-indigo-400 mb-2">AD1 Show Reel</h2>
+                <h2 className="text-2xl font-bold text-indigo-400 mb-2">Action Promo Showcase</h2>
                 <p className="text-white/80 text-sm">Experience our latest cinematic innovations and storytelling breakthroughs.</p>
               </div>
               <motion.button

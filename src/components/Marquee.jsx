@@ -10,22 +10,28 @@ const logos = [
   { name: 'Kalees', src: '/assets/kalees.png' },
   { name: 'Incube8', src: '/assets/incube8.png' },
   { name: 'Adarsh Telemedia', src: '/assets/adarsh.png' },
+  { name: 'Dharma', src: '/assets/Dharma_productions.jpg' }, // Placeholder, add actual file
 ];
 
 export default function Marquee() {
   return (
     <section className="bg-black py-12 text-white">
-      <div className="flex overflow-x-auto scrollbar-hide px-6 space-x-10">
+      <div className="flex overflow-x-auto scrollbar-hide px-6 space-x-12">
         {logos.map((logo, index) => (
           <div
             key={index}
-            className="min-w-[100px] h-[60px] grayscale hover:grayscale-0 transition duration-300 opacity-60 hover:opacity-100 flex items-center justify-center"
+            className="min-w-[120px] flex flex-col items-center justify-center"
           >
-            <img
-              src={logo.src}
-              alt={logo.name}
-              className="h-full object-contain"
-            />
+            <div className="h-[80px] w-[120px] flex items-center justify-center grayscale hover:grayscale-0 transition duration-300 opacity-60 hover:opacity-100">
+              <img
+                src={logo.src}
+                alt={logo.name}
+                className="h-full max-w-full object-contain"
+              />
+            </div>
+            <div className="mt-2 text-center w-full text-sm font-medium">
+              {logo.name}
+            </div>
           </div>
         ))}
       </div>

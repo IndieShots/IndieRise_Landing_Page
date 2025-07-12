@@ -6,7 +6,7 @@ import './WhatWeDo.css'; // Make sure to create and import the CSS file
 const services = [
   { title: 'IndieShots', icon: 'assets/IND.png' },
   { title: 'AI Avatars & Motion Capture', icon: 'assets/AIavatar.png' },
-  { title: 'Foundational Models & VFX', icon: 'assets/VFX.png'  },
+  { title: 'Foundational Models & VFX Pipelines', icon: 'assets/VFX.png'  },
   { title: 'Creative Education & Labs', icon: 'assets/CEL.png'  },
 ];
 
@@ -43,6 +43,18 @@ export default function WhatWeDo() {
             <div
               key={service.title}
               className={`fancy-service-card card-${index + 1}`}
+              onClick={() => {
+                if (service.title === 'IndieShots') {
+                  window.open('https://docs.google.com/forms/d/e/1FAIpQLSdyTE7GXksNo6UbZWfq30biHkxUUQkYbTKNrHK8pTU3KXN1kg/viewform?usp=dialog', '_blank', 'noopener,noreferrer');
+                } else if (service.title === 'AI Avatars & Motion Capture' || service.title === 'Foundational Models & VFX' || service.title === 'Foundational Models & VFX Pipelines') {
+                  const subject = encodeURIComponent(`Inquiry about ${service.title} services`);
+                  const body = encodeURIComponent(`Hi Shashwat,\n\nI'm interested in learning more about your ${service.title} services.\n\nBest regards,\n[Your Name]`);
+                  window.open(`mailto:shashwat@theindierise.com?subject=${subject}&body=${body}`, '_blank');
+                } else if (service.title === 'Creative Education & Labs') {
+                  window.open('https://elearn.nptel.ac.in/shop/iit-workshops/ongoing/ai-powered-content-creation-filmmaking-from-imagination-to-execution-batch-2/?v=c86ee0d9d7ed', '_blank', 'noopener,noreferrer');
+                }
+              }}
+              style={{ cursor: (service.title === 'IndieShots' || service.title === 'AI Avatars & Motion Capture' || service.title === 'Foundational Models & VFX' || service.title === 'Foundational Models & VFX Pipelines' || service.title === 'Creative Education & Labs') ? 'pointer' : 'default' }}
             >
               <div className="card-content">
                 <div className="fancy-card-icon">
