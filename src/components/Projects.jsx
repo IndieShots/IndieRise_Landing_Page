@@ -40,7 +40,7 @@ const projects = [
     links: [
       {
         type: 'imdb',
-        url: 'https://www.imdb.com/title/tt37541579',
+        url: 'https://www.imdb.com/title/tt37541579/',
         icon: ExternalLink,
         label: 'IMDb'
       },
