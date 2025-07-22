@@ -1,4 +1,5 @@
 import React from 'react';
+import ReactGA from 'react-ga4';
  
 
 import './WhatWeDo.css'; // Make sure to create and import the CSS file
@@ -44,13 +45,21 @@ export default function WhatWeDo() {
               key={service.title}
               className={`fancy-service-card card-${index + 1}`}
               onClick={() => {
+                ReactGA.event({
+                  category: 'Card',
+                  action: 'Clicked',
+                  label: service.title
+                });
                 if (service.title === 'IndieShots') {
+                  ReactGA.event({ category: 'Form', action: 'Clicked Google Form', label: 'IndieShots Card' });
                   window.open('https://docs.google.com/forms/d/e/1FAIpQLSdyTE7GXksNo6UbZWfq30biHkxUUQkYbTKNrHK8pTU3KXN1kg/viewform?usp=dialog', '_blank', 'noopener,noreferrer');
                 } else if (service.title === 'AI Avatars & Motion Capture' || service.title === 'Foundational Models & VFX' || service.title === 'Foundational Models & VFX Pipelines') {
+                  ReactGA.event({ category: 'Mailto', action: 'Clicked Mailto', label: service.title });
                   const subject = encodeURIComponent(`Inquiry about ${service.title} services`);
                   const body = encodeURIComponent(`Hi Shashwat,\n\nI'm interested in learning more about your ${service.title} services.\n\nBest regards,\n[Your Name]`);
                   window.open(`mailto:shashwat@theindierise.com?subject=${subject}&body=${body}`, '_blank');
                 } else if (service.title === 'Creative Education & Labs') {
+                  ReactGA.event({ category: 'Outbound', action: 'Clicked NPTEL Workshop', label: service.title });
                   window.open('https://elearn.nptel.ac.in/shop/iit-workshops/ongoing/ai-powered-content-creation-filmmaking-from-imagination-to-execution-batch-2/?v=c86ee0d9d7ed', '_blank', 'noopener,noreferrer');
                 }
               }}

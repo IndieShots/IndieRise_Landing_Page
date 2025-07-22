@@ -1,12 +1,18 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
+import ReactGA from 'react-ga4';
 
 export default function Hero() {
   const canvasRef = useRef(null);
   const [showShowReel, setShowShowReel] = useState(false);
 
   const handleShowReelClick = () => {
+    ReactGA.event({
+      category: 'Button',
+      action: 'Clicked Watch Show Reel',
+      label: 'Hero Section'
+    });
     setShowShowReel(true);
   };
 
@@ -187,6 +193,7 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             className="border border-white px-8 py-3 text-lg rounded hover:bg-white hover:text-black transition"
+            onClick={() => ReactGA.event({ category: 'Form', action: 'Clicked Google Form', label: 'IndieShots Hero' })}
           >
             EXPLORE INDIESHOTS
           </a>
@@ -223,6 +230,9 @@ export default function Hero() {
                   controls 
                   autoPlay 
                   className="w-full h-full object-contain" 
+                  onPlay={() => ReactGA.event({ category: 'Video', action: 'Play', label: 'Show Reel' })}
+                  onPause={() => ReactGA.event({ category: 'Video', action: 'Pause', label: 'Show Reel' })}
+                  onEnded={() => ReactGA.event({ category: 'Video', action: 'Ended', label: 'Show Reel' })}
                 />
               </div>
               <div className="p-6">

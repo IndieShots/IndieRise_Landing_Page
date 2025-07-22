@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ExternalLink, Instagram } from 'lucide-react'; 
+import ReactGA from 'react-ga4';
 
 const projects = [
   {
@@ -189,8 +190,9 @@ export default function ProjectsShowcase() {
                 preload="metadata"
                 className="w-full h-full object-cover"
                 style={{}}
-                onLoadStart={() => console.log(`Loading video: ${selectedProject.title}`)}
-                onCanPlay={() => console.log(`Video ready: ${selectedProject.title}`)}
+                onPlay={() => ReactGA.event({ category: 'Video', action: 'Play', label: selectedProject.title })}
+                onPause={() => ReactGA.event({ category: 'Video', action: 'Pause', label: selectedProject.title })}
+                onEnded={() => ReactGA.event({ category: 'Video', action: 'Ended', label: selectedProject.title })}
               />
             ) : (
               <img
@@ -236,6 +238,7 @@ export default function ProjectsShowcase() {
                         className="flex items-center gap-2 text-indigo-400 hover:text-indigo-300 transition-colors duration-300"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
+                        onClick={() => ReactGA.event({ category: 'Outbound', action: 'Click', label: `${selectedProject.title} - ${link.label}` })}
                       >
                         <IconComponent size={20} />
                         <span className="text-sm font-medium">{link.label}</span>

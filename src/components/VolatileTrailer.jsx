@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import ReactGA from 'react-ga4';
 
 export default function VolatileTrailer() {
   const [isHovered, setIsHovered] = useState(false);
@@ -20,6 +21,9 @@ export default function VolatileTrailer() {
               controls
               autoPlay
               className="w-full h-full rounded-xl border border-white shadow-xl"
+              onPlay={() => ReactGA.event({ category: 'Video', action: 'Play', label: 'Volatile Trailer' })}
+              onPause={() => ReactGA.event({ category: 'Video', action: 'Pause', label: 'Volatile Trailer' })}
+              onEnded={() => ReactGA.event({ category: 'Video', action: 'Ended', label: 'Volatile Trailer' })}
             />
           </div>
         </div>
